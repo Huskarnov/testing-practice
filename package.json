@@ -1,0 +1,25 @@
+{
+  "name": "testing",
+  "version": "1.0.0",
+  "description": "testing practice project",
+  "homepage": "https://github.com/Huskarnov/testing-practice#readme",
+  "bugs": {
+    "url": "https://github.com/Huskarnov/testing-practice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Huskarnov/testing-practice.git"
+  },
+  "license": "ISC",
+  "author": "Huskarnov",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "babel-jest": "^30.0.5",
+    "jest": "^30.0.5"
+  }
+}
